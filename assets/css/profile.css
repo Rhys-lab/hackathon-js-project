@@ -1,0 +1,102 @@
+/* profile css */
+
+/* PROFILE PAGE */
+.profile-hero {
+  padding: 56px 0 32px;
+}
+
+.profile-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-level-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent-tint);
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 4px 10px;
+  margin-top: 6px;
+}
+
+.xp-bar-wrap {
+  margin-top: 22px;
+  max-width: 420px;
+}
+
+.xp-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+
+.xp-bar-track {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--accent-tint-2);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.xp-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.history-list {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13.5px;
+}
+
+.history-row:last-child {
+  border-bottom: 0;
+}
+
+.history-row .name {
+  font-weight: 600;
+}
+
+.history-row .date {
+  color: var(--ink-faint);
+  font-size: 12.5px;
+}
+
+.empty-note {
+  padding: 22px 18px;
+  color: var(--ink-faint);
+  font-size: 13.5px;
+}

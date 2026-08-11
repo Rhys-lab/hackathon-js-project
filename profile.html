@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My profile — McHack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/profile.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html">Mc<span>Hack</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="hackathons.html">Hackathons</a>
+          <a href="event.html?id=aurora-online-2026">Event Example</a>
+          <a href="host.html" data-auth-required>Host</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="host.html" class="btn btn-primary btn-sm nav-host-btn"
+            data-auth-required
+            aria-label="Host a hackathon"
+            ><span class="nav-host-icon" aria-hidden="true">➕</span><span
+              class="nav-host-text"
+              >Host a hackathon</span
+            ></a
+          >
+          <div data-auth-slot></div>
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="profile-hero">
+      <div class="wrap" id="profileContent">
+        <!-- filled in by profile.js below once we know who's logged in -->
+      </div>
+    </section>
+
+    <div class="wrap" id="badgesSection">
+      <h3 style="margin-bottom: 14px">Achievements</h3>
+      <div class="admin-stats" id="badgesGrid"></div>
+    </div>
+
+    <div class="wrap" id="upcomingSection">
+      <h3 style="margin-bottom: 14px">Upcoming events</h3>
+      <div class="history-list" id="upcomingList"></div>
+    </div>
+
+    <div class="wrap" id="savedSection">
+      <h3 style="margin-bottom: 14px">Saved for later</h3>
+      <div class="history-list" id="savedList"></div>
+    </div>
+
+    <div class="wrap" id="historySection">
+      <h3 style="margin-bottom: 14px">Your registration history</h3>
+      <div class="history-list" id="historyList"></div>
+      <p style="font-size: 12px; color: var(--ink-faint); margin-top: 10px">
+        This list only shows events you personally registered for — no other
+        user can see it, and you can't see anyone else's.
+      </p>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-bottom" style="border-top: 0; padding-top: 0">
+          <span>© <span data-year></span> McHack. All rights reserved.</span>
+          <span class="bracket-mark">Created_by_Rhys</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/profile.js"></script>
+  </body>
+</html>

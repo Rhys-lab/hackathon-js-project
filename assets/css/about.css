@@ -1,0 +1,3 @@
+/* about.html currently reuses only shared components (nav, footer,
+   buttons, .admin-hero/.admin-stat "stats banner" pattern, etc.) — all
+   defined in ../css/style.css. Add page-specific rules here if needed. */

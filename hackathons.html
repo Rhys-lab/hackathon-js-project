@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hackathons — McHack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/hackathons.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html">Mc<span>Hack</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="hackathons.html" class="active">Hackathons</a>
+          <a href="event.html?id=aurora-online-2026">Event Example</a>
+          <a href="host.html" data-auth-required>Host</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+        <div class="nav-actions">
+          <input
+            type="search"
+            class="nav-search"
+            id="navSearch"
+            placeholder=" Search hackathons…"
+          />
+          <a href="host.html" class="btn btn-primary btn-sm nav-host-btn"
+            data-auth-required
+            aria-label="Host a hackathon"
+            ><span class="nav-host-icon" aria-hidden="true">➕</span><span
+              class="nav-host-text"
+              >Host a hackathon</span
+            ></a
+          >
+          <div data-auth-slot></div>
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <div class="listing-shell">
+        <aside class="filter-rail" id="filter-rail">
+          <div class="filter-group">
+            <h5>Mode // action</h5>
+            <div class="filter-opt active" data-mode="All">All hackathons</div>
+            <div class="filter-opt" data-mode="Online">🌐 Online</div>
+            <div class="filter-opt" data-mode="Onground">📍 Onground</div>
+          </div>
+          <div class="filter-group">
+            <h5>Team size</h5>
+            <label class="filter-opt"
+              ><input type="checkbox" checked /> Solo friendly</label
+            >
+            <label class="filter-opt"
+              ><input type="checkbox" checked /> 2–4 people</label
+            >
+            <label class="filter-opt"
+              ><input type="checkbox" /> 5+ people</label
+            >
+          </div>
+          <div class="filter-group">
+            <h5>Prize pool</h5>
+            <label class="filter-opt"
+              ><input type="checkbox" checked /> Under $10k</label
+            >
+            <label class="filter-opt"
+              ><input type="checkbox" checked /> $10k+</label
+            >
+          </div>
+          <a href="host.html" class="btn btn-ghost btn-block btn-sm"
+            >Host your own →</a
+          >
+        </aside>
+
+        <main class="list-main">
+          <div class="list-toolbar">
+            <div class="search-bar">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2a74eb"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.3-4.3" />
+              </svg>
+              <input
+                type="text"
+                id="listing-search"
+                placeholder="Search by name or theme…"
+              />
+            </div>
+          </div>
+          <p class="eyebrow" style="margin-bottom: 0">
+            <span id="result-count">6</span> hackathons_found
+          </p>
+          <div
+            id="listing-rows"
+            style="
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+              margin-top: 14px;
+            "
+          ></div>
+        </main>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="logo" href="index.html">Mc <span>Hack</span></a>
+            <p style="margin-top: 12px; max-width: 260px">
+              A directory of hackathons for builders — and a toolkit for the
+              teams who run them.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="hackathons.html">Browse hackathons</a>
+            <a href="host.html" data-auth-required>Host a hackathon</a>
+            <a href="event.html?id=aurora-online-2026">Event page</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="about.html">About</a>
+            <a href="#">Guidelines</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+        <div class="footer-bottom" style="border-top: 0; padding-top: 0">
+          <span>© <span data-year></span> McHack. All rights reserved.</span>
+          <span class="bracket-mark">Created_by_Rhys</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/hackathons.js"></script>
+  </body>
+</html>

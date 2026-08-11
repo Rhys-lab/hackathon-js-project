@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in — McHack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/login.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html">Mc<span>Hack</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="hackathons.html">Hackathons</a>
+          <a href="event.html?id=aurora-online-2026">Event Example</a>
+          <a href="host.html" data-auth-required>Host</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="host.html" class="btn btn-primary btn-sm nav-host-btn"
+            data-auth-required
+            aria-label="Host a hackathon"
+            ><span class="nav-host-icon" aria-hidden="true">➕</span><span
+              class="nav-host-text"
+              >Host a hackathon</span
+            ></a
+          >
+          <div data-auth-slot></div>
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="auth-section">
+      <div class="wrap">
+        <div class="auth-card">
+          <div class="auth-tabs">
+            <button class="auth-tab active" data-auth-tab="login">
+              Log in
+            </button>
+            <button class="auth-tab" data-auth-tab="signup">Sign up</button>
+          </div>
+
+          <div class="auth-error" id="authError"></div>
+
+          <form class="auth-form active" id="loginForm" data-auth-form="login">
+            <div class="field">
+              <label for="loginEmail">Email</label>
+              <input
+                type="email"
+                id="loginEmail"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="loginPassword">Password</label>
+              <input
+                type="password"
+                id="loginPassword"
+                placeholder="Password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Log in
+            </button>
+          </form>
+
+          <form class="auth-form" id="signupForm" data-auth-form="signup">
+            <div class="field">
+              <label for="signupName">Full name</label>
+              <input
+                type="text"
+                id="signupName"
+                placeholder="Ada Lovelace"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="signupEmail">Email</label>
+              <input
+                type="email"
+                id="signupEmail"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="signupPassword">Password</label>
+              <input
+                type="password"
+                id="signupPassword"
+                placeholder="At least 6 characters"
+                required
+              />
+            </div>
+            <div class="field">
+              <label>Account type</label>
+              <div
+                class="role-select"
+                role="radiogroup"
+                aria-label="Account type"
+              >
+                <button
+                  type="button"
+                  class="role-option active"
+                  data-role="user"
+                  aria-pressed="true"
+                >
+                  <span class="role-badge">User</span>
+                  <span class="role-option-desc"
+                    >Browse & register for hackathons</span
+                  >
+                </button>
+                <button
+                  type="button"
+                  class="role-option"
+                  data-role="admin"
+                  aria-pressed="false"
+                >
+                  <span class="role-badge admin">Admin</span>
+                  <span class="role-option-desc"
+                    >Manage users, events & logins</span
+                  >
+                </button>
+              </div>
+              <input type="hidden" id="signupRole" value="user" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Create account
+            </button>
+          </form>
+
+          <p class="auth-hint">
+            Your registration history and XP are tied to your account and only
+            visible to you and site admins.
+          </p>
+          <p class="demo-note">
+            Demo accounts — <span class="role-badge">user</span>
+            <b>demo@mchack.dev</b> / demo1234 ·
+            <span class="role-badge admin">admin</span>
+            <b>admin@mchack.dev</b> / admin123
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="logo" href="index.html">Mc <span>Hack</span></a>
+            <p style="margin-top: 12px; max-width: 260px">
+              A directory of hackathons for builders — and a toolkit for the
+              teams who run them.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="hackathons.html">Browse hackathons</a>
+            <a href="host.html" data-auth-required>Host a hackathon</a>
+            <a href="event.html?id=aurora-online-2026">Event page</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="about.html">About</a>
+            <a href="#">Guidelines</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+        <div class="footer-bottom" style="border-top: 0; padding-top: 0">
+          <span>© <span data-year></span> McHack. All rights reserved.</span>
+          <span class="bracket-mark">Created_by_Rhys</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/login.js"></script>
+  </body>
+</html>

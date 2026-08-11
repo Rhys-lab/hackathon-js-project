@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — McHack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html">Mc<span>Hack</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="hackathons.html">Hackathons</a>
+          <a href="event.html?id=aurora-online-2026">Event Example</a>
+          <a href="host.html" data-auth-required>Host</a>
+          <a href="about.html" class="active">About</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="host.html" class="btn btn-primary btn-sm nav-host-btn"
+            data-auth-required
+            aria-label="Host a hackathon"
+            ><span class="nav-host-icon" aria-hidden="true">➕</span><span
+              class="nav-host-text"
+              >Host a hackathon</span
+            ></a
+          >
+          <div data-auth-slot></div>
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="admin-hero">
+      <div class="wrap">
+        <p class="eyebrow">about</p>
+        <h1>Built for builders</h1>
+        <p style="color: var(--ink-soft); margin-top: 8px; max-width: 560px">
+          McHack is a directory of hackathons — and a small toolkit for the
+          organisers who run them. Find an event, see who's registered, and
+          track your own progress as you build.
+        </p>
+      </div>
+    </section>
+
+    <div class="wrap" style="padding: 48px 0">
+      <div
+        style="
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+          gap: 24px;
+          margin-bottom: 48px;
+        "
+      >
+        <div class="hero-panel">
+          <div class="hero-panel-head">
+            <b>What we do</b>
+          </div>
+          <p style="color: var(--ink-soft); padding: 0 4px 12px">
+            We list online and on-ground hackathons in one place, with real
+            timelines, prize pools, and team-size requirements — no guesswork.
+          </p>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-panel-head">
+            <b>Who it's for</b>
+          </div>
+          <p style="color: var(--ink-soft); padding: 0 4px 12px">
+            Students and early-career builders looking for their next event, and
+            hosts who want a simple place to publish one.
+          </p>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-panel-head">
+            <b>Why an account</b>
+          </div>
+          <p style="color: var(--ink-soft); padding: 0 4px 12px">
+            Logging in unlocks full event details, one-click registration, an
+            XP/level system, and a dashboard that tracks everything you've
+            joined.
+          </p>
+        </div>
+      </div>
+
+      <h3 style="margin-bottom: 14px">How McHack works</h3>
+      <div class="admin-stats" style="margin-bottom: 12px">
+        <div class="admin-stat">
+          <div class="k">1. Browse</div>
+          <div class="v" style="font-size: 15px">Public showcase</div>
+        </div>
+        <div class="admin-stat">
+          <div class="k">2. Log in</div>
+          <div class="v" style="font-size: 15px">Unlock full details</div>
+        </div>
+        <div class="admin-stat">
+          <div class="k">3. Register</div>
+          <div class="v" style="font-size: 15px">Join & earn XP</div>
+        </div>
+        <div class="admin-stat">
+          <div class="k">4. Host</div>
+          <div class="v" style="font-size: 15px">Admins manage events</div>
+        </div>
+      </div>
+      <p style="font-size: 13px; color: var(--ink-faint)">
+        Anyone can browse the hackathon showcase without an account. Full event
+        details (rules, participants, updates, gallery) and registration require
+        a free account. Admin accounts can additionally manage events, view all
+        registrations, and search users.
+      </p>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="logo" href="index.html">Mc <span>Hack</span></a>
+            <p style="margin-top: 12px; max-width: 260px">
+              A directory of hackathons for builders — and a toolkit for the
+              teams who run them.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="hackathons.html">Browse hackathons</a>
+            <a href="host.html" data-auth-required>Host a hackathon</a>
+            <a href="event.html?id=aurora-online-2026">Event page</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="about.html">About</a>
+            <a href="#">Guidelines</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+        <div class="footer-bottom" style="border-top: 0; padding-top: 0">
+          <span>© <span data-year></span> McHack. All rights reserved.</span>
+          <span class="bracket-mark">Created_by_Rhys</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — McHack Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/admin.css" />
+  </head>
+  <body>
+    <div id="adminWrapper">
+      <aside class="admin-sidebar" id="adminSidebar"></aside>
+
+      <div id="adminContentCol">
+        <nav class="admin-topbar" id="adminTopbar"></nav>
+
+        <main class="admin-main" id="adminMain">
+          <div class="admin-page-head">
+            <div>
+              <h1>Dashboard</h1>
+              <p>An overview of users, registrations, and events — demo data stored in this browser only.</p>
+            </div>
+          </div>
+
+          <div class="admin-cards-row" id="dashCards"></div>
+
+          <div class="dash-grid">
+            <div class="admin-panel">
+              <div class="admin-panel-head">
+                <h3>Registrations by event</h3>
+              </div>
+              <div class="bar-chart" id="dashChart"></div>
+            </div>
+
+            <div class="admin-panel">
+              <div class="admin-panel-head">
+                <h3>Recent registrations</h3>
+              </div>
+              <ul class="feed-list" id="dashRegFeed"></ul>
+            </div>
+          </div>
+
+          <div class="admin-panel">
+            <div class="admin-panel-head">
+              <h3>Recent logins</h3>
+              <a href="loginHistory.html" class="btn btn-ghost btn-sm">View all</a>
+            </div>
+            <ul class="feed-list" id="dashLoginFeed"></ul>
+          </div>
+        </main>
+
+        <footer class="admin-footer">© <span data-year></span> McHack Admin</footer>
+      </div>
+    </div>
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>

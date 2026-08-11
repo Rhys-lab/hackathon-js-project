@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Build Sprint — McHack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/event.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html">Mc<span>Hack</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="hackathons.html">Hackathons</a>
+          <a href="event.html?id=aurora-online-2026" class="active"
+            >Event Example</a
+          >
+          <a href="host.html" data-auth-required>Host</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+        <div class="nav-actions">
+          <input
+            type="search"
+            class="nav-search"
+            id="navSearch"
+            placeholder=" Search hackathons…"
+          />
+          <a href="host.html" class="btn btn-primary btn-sm nav-host-btn"
+            data-auth-required
+            aria-label="Host a hackathon"
+            ><span class="nav-host-icon" aria-hidden="true">➕</span><span
+              class="nav-host-text"
+              >Host a hackathon</span
+            ></a
+          >
+          <div data-auth-slot></div>
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="event-hero">
+      <div class="wrap">
+        <!-- filled by initEventPage() -> renderEventHero() in script.js, based on ?id= -->
+        <div id="event-hero-content"></div>
+        <div class="event-tabs" id="event-tabs"></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="event-body">
+        <div class="panel" id="event-panel">
+          <!-- filled by renderEventTabs() in script.js -->
+        </div>
+
+        <aside id="event-sidebar">
+          <!-- filled by renderEventSidebar() in script.js -->
+        </aside>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="logo" href="index.html">Mc <span>Hack</span></a>
+            <p style="margin-top: 12px; max-width: 260px">
+              A directory of hackathons for builders — and a toolkit for the
+              teams who run them.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="hackathons.html">Browse hackathons</a>
+            <a href="host.html" data-auth-required>Host a hackathon</a>
+            <a href="event.html?id=aurora-online-2026">Event page</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="about.html">About</a>
+            <a href="#">Guidelines</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+        <div class="footer-bottom" style="border-top: 0; padding-top: 0">
+          <span>© <span data-year></span> McHack. All rights reserved.</span>
+          <span class="bracket-mark">Created_by_Rhys</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/event.js"></script>
+  </body>
+</html>

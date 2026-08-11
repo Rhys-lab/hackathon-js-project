@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Host a hackathon — McHack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/host.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html">Mc<span>Hack</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="hackathons.html">Hackathons</a>
+          <a href="event.html?id=aurora-online-2026">Event Example</a>
+          <a href="host.html" class="active" data-auth-required>Host</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+        <div class="nav-actions">
+          <input
+            type="search"
+            class="nav-search"
+            id="navSearch"
+            placeholder=" Search hackathons…"
+          />
+          <a href="host.html" class="btn btn-primary btn-sm nav-host-btn"
+            data-auth-required
+            aria-label="Host a hackathon"
+            ><span class="nav-host-icon" aria-hidden="true">➕</span><span
+              class="nav-host-text"
+              >Host a hackathon</span
+            ></a
+          >
+          <div data-auth-slot></div>
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="hostGate" style="display: none">
+      <section class="host-hero dot-field">
+        <div class="wrap">
+          <p class="eyebrow">host_a_hackathon</p>
+          <h1>
+            Bring your community together and run a hackathon that people
+            remember.
+          </h1>
+          <p>
+            Whether it's a company challenge, a campus event, online or in
+            person — McHack gives you the event page, the report template, and
+            the hosting guideline in one place.
+          </p>
+          <a href="#fill-form" class="btn btn-primary">Start hosting</a>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <div class="host-options">
+          <div class="host-option">
+            <span class="num">01</span>
+            <h4>For company — online</h4>
+            <p>
+              Run a remote challenge for your community or customers, judged and
+              streamed entirely online.
+            </p>
+            <ul>
+              <li>Custom event page with your branding</li>
+              <li>Submission portal & judging dashboard</li>
+              <li>Post-event report & guideline templates</li>
+            </ul>
+            <a href="#fill-form" class="btn btn-outline btn-sm btn-block"
+              >Choose this</a
+            >
+          </div>
+          <div class="host-option">
+            <span class="num">02</span>
+            <h4>For company — on-person</h4>
+            <p>
+              Host builders at your office or a venue, with McHack handling
+              registration and the schedule.
+            </p>
+            <ul>
+              <li>Venue & logistics checklist</li>
+              <li>On-site check-in tools</li>
+              <li>Sponsor & ads placement on your event page</li>
+            </ul>
+            <a href="#fill-form" class="btn btn-outline btn-sm btn-block"
+              >Choose this</a
+            >
+          </div>
+          <div class="host-option">
+            <span class="num">03</span>
+            <h4>For student — online / in-person</h4>
+            <p>
+              Built for campus clubs running their first hackathon, either
+              format, with the lightest setup.
+            </p>
+            <ul>
+              <li>Free listing on the Hackathons page</li>
+              <li>Starter guideline & judging rubric</li>
+              <li>Optional company sponsorship matching</li>
+            </ul>
+            <a href="#fill-form" class="btn btn-outline btn-sm btn-block"
+              >Choose this</a
+            >
+          </div>
+        </div>
+
+        <div class="host-ads">
+          <div class="l">
+            <div class="k">ads // company logo</div>
+            <h4>
+              Your logo appears on the event page and hosting guideline once
+              approved.
+            </h4>
+          </div>
+          <a href="#fill-form" class="btn btn-outline btn-sm"
+            >Add company logo</a
+          >
+        </div>
+
+        <div id="fill-form" class="host-forms">
+          <div class="form-panel">
+            <div class="ic-box">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2a74eb"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M3 9h18M8 4v5" />
+              </svg>
+            </div>
+            <h3>Fill form for hosting event</h3>
+            <p>
+              Tell us the basics — we'll follow up with the event report and
+              hosting guideline within one business day.
+            </p>
+            <form data-fake-submit data-requires-login>
+              <div class="field">
+                <label for="orgName">Organizer / company name</label>
+                <input
+                  type="text"
+                  id="orgName"
+                  placeholder="e.g. Aurora Labs"
+                  required
+                />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="hostType">Hosting type</label>
+                  <select id="hostType">
+                    <option>Company — online</option>
+                    <option>Company — on-person</option>
+                    <option>Student — online</option>
+                    <option>Student — in-person</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="hostDate">Preferred date</label>
+                  <input type="date" id="hostDate" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="hostEmail">Contact email</label>
+                <input
+                  type="email"
+                  id="hostEmail"
+                  placeholder="you@company.com"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="hostNotes">Anything else we should know?</label>
+                <textarea
+                  id="hostNotes"
+                  rows="3"
+                  placeholder="Expected participants, theme, sponsors…"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                Submit hosting request
+              </button>
+            </form>
+          </div>
+
+          <div class="form-panel">
+            <div class="ic-box">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2a74eb"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4" />
+                <path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+            </div>
+            <h3>Upload company logo & guideline assets</h3>
+            <p>
+              These appear on your event page and in the ads strip shown to
+              participants across McHack.
+            </p>
+            <div class="upload-drop" id="dropZone">
+              <b>Click to upload</b> or drag your logo here — SVG or PNG, up to
+              2MB
+              <input
+                type="file"
+                id="fileInput"
+                accept=".svg, .png"
+                style="display: none"
+              />
+            </div>
+            <div class="field">
+              <label for="siteUrl">Company website</label>
+              <input
+                type="url"
+                id="siteUrl"
+                placeholder="https://yourcompany.com"
+              />
+            </div>
+            <div class="field">
+              <label for="guideline">Event guideline notes</label>
+              <textarea
+                id="guideline"
+                rows="4"
+                placeholder="Judging criteria, code of conduct, submission format…"
+              ></textarea>
+            </div>
+            <button type="button" class="btn btn-outline btn-block" disabled>
+              Assets save automatically
+            </button>
+            <p class="form-note">
+              A full event report template is generated after your hackathon
+              ends.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /#hostGate -->
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-bottom" style="border-top: 0; padding-top: 0">
+          <span>© <span data-year></span> McHack. All rights reserved.</span>
+          <span class="bracket-mark">Created_by_Rhys</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/host.js"></script>
+  </body>
+</html>

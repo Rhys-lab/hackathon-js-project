@@ -1,0 +1,224 @@
+/* event . css  */
+
+
+
+.event-hero {
+  border-bottom: 1px solid var(--border);
+  padding: 36px 0 0;
+}
+
+.event-hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.event-title-block h1 {
+  font-size: clamp(26px, 3.6vw, 38px);
+  margin-bottom: 10px;
+}
+
+.event-title-block .meta-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.event-title-block .meta-row i {
+  color: var(--accent);
+  font-style: normal;
+  margin-right: 4px;
+}
+
+.event-cta-block {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.event-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.event-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.event-tab {
+  padding: 14px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.event-tab.active {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.event-body {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  padding: 40px 0 80px;
+  align-items: start;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  min-height: 280px;
+}
+
+.panel h3 {
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.panel p {
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  margin: 0 0 14px;
+}
+
+.side-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.side-card h5 {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-faint);
+  margin: 0 0 12px;
+}
+
+.stat-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.stat-line:last-child {
+  border-bottom: 0;
+}
+
+.stat-line b {
+  font-family: var(--font-mono);
+}
+
+.timeline-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.timeline-item:last-child {
+  border: 0;
+}
+
+.timeline-item .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-strong);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.timeline-item.done .dot {
+  background: var(--accent);
+}
+
+.timeline-item .t {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.timeline-item .d {
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+}
+/* EVENT REGISTRATION MODAL */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 19, 26, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lift);
+  padding: 28px;
+}
+
+.modal-card h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+}
+
+.modal-sub {
+  margin: 0 0 20px;
+  color: var(--ink-soft);
+  font-size: 13.5px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  font-size: 15px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px;
+}
+
+.modal-close:hover {
+  color: var(--ink);
+}
+
+/* ==========================================================
+   RESPONSIVE OVERRIDES (kept at end of file so they win the
+   cascade over same-specificity base rules defined above)
+   ========================================================== */
+
+@media (max-width: 980px) {
+
+  .event-body {
+    grid-template-columns: 1fr;
+  }
+}

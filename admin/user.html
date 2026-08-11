@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Users — McHack Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/admin.css" />
+  </head>
+  <body>
+    <div id="adminWrapper">
+      <aside class="admin-sidebar" id="adminSidebar"></aside>
+
+      <div id="adminContentCol">
+        <nav class="admin-topbar" id="adminTopbar"></nav>
+
+        <main class="admin-main" id="adminMain">
+          <div class="admin-page-head">
+            <div>
+              <h1>Users</h1>
+              <p>Every account on the site, their role, and their XP progress.</p>
+            </div>
+            <div class="admin-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="search" id="userSearch" placeholder="Search by name, email, or role…" />
+            </div>
+          </div>
+
+          <div class="admin-panel">
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>XP / Level</th>
+                    <th>Registrations</th>
+                    <th>Joined</th>
+                  </tr>
+                </thead>
+                <tbody id="usersTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </main>
+
+        <footer class="admin-footer">© <span data-year></span> McHack Admin</footer>
+      </div>
+    </div>
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>
